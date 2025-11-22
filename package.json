@@ -1,0 +1,25 @@
+{
+    "name": "page-replacement-algorithms",
+    "version": "1.0.0",
+    "description": "Page replacement algorithms simulation (Random and NRU)",
+    "type": "module",
+    "main": "src/main.js",
+    "scripts": {
+        "start": "node src/main.js",
+        "random": "node src/main.js random",
+        "nru": "node src/main.js nru",
+        "compare": "node src/main.js random compare",
+        "test": "node src/main.js random single 5000"
+    },
+    "keywords": [
+        "page-replacement",
+        "virtual-memory",
+        "operating-systems",
+        "simulation"
+    ],
+    "author": "",
+    "license": "MIT",
+    "engines": {
+        "node": ">=14.0.0"
+    }
+}
